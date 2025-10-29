@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Data Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <section class="form-section">
+      <h2>Form Input Data Mahasiswa</h2>
+      <form id="formMahasiswa">
+        <label>Nama Lengkap</label>
+        <input type="text" id="nama" required placeholder="Masukkan nama lengkap...">
+
+        <label>NIM</label>
+        <input type="text" id="nim" required placeholder="Masukkan NIM...">
+
+        <label>Semester</label>
+        <input type="number" id="semester" min="1" max="14" required placeholder="Masukkan semester...">
+
+        <label>Program Studi</label>
+        <select id="prodi" required>
+          <option value="">-- Pilih Program Studi --</option>
+          <option>Teknik Informatika</option>
+          <option>Sistem Informasi</option>
+          <option>Teknik Komputer</option>
+          <option>Manajemen</option>
+          <option>Akuntansi</option>
+          <option>Teknik Sipil</option>
+          <option>Hukum</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email" id="email" required placeholder="Masukkan email...">
+
+        <button type="submit">Kirim Data</button>
+      </form>
+    </section>
+
+    <section class="table-section">
+      <h2>Data Mahasiswa Terkirim</h2>
+      <table id="tabelMahasiswa">
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>NIM</th>
+            <th>Semester</th>
+            <th>Prodi</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td colspan="5" class="kosong">Belum ada data</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="info-section">
+      <h3>Informasi Pengiriman</h3>
+      <p>Apa yang terjadi saat Anda klik "Kirim Data"?</p>
+      <hr>
+      <ul>
+        <li>Data ditampilkan di console.</li>
+        <li>Data disimpan di array.</li>
+        <li>Jumlah data di-update.</li>
+        <li>Form akan kosong kembali.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
